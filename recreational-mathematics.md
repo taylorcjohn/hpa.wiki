@@ -1,5 +1,4 @@
-# hpa applications : recreational 
+# hpa applications : recreational mathematics
 
 hpa can be used to discover *hidden* values in high precision floating point values
-
 
