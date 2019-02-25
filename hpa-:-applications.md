@@ -2,7 +2,7 @@
 
 Record of hpa applications
 
-* [[optimization|optimization]]
+* [[optimization|optimization applications]]
 
-* [[recreational|recreational]]
+* [[recreational|recreational mathematics]]
 
