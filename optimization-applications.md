@@ -1,6 +1,6 @@
-* hpa : optimization applications
+# hpa : optimization applications
 
-### Geometric programming
+## jtaylor 2019-02-22 : Geometric programming
 
 The job project provides a framework for implementing GP problems and automatically submits
 the problem to all available solvers *cp.installed_solvers()*
