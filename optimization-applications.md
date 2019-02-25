@@ -1,7 +1,5 @@
 * hpa : optimization applications
 
-## Project jom
-
 ### Geometric programming
 
 The job project provides a framework for implementing GP problems and automatically submits
