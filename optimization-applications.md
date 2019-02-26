@@ -47,31 +47,17 @@ the calculated solution.  Different solvers return slightly different results e.
   SCS   15.874507866355028
   OSQP  15.874507866387543
 ```
-python jom\_example.py
-
-    optimal value with ECOS 15.874507860360866
-
+and *hpa* approximates these:
+```
     top 2 best approximations to 15.874507860360866
      approximation             error                value          
      6 / 1  * sqrt(7)          0.000000006026678    15.874507866387544
      999 / 109  * sqrt(3)     -0.000023853376387    15.874484006984479
 
-    optimal value with ECOS_BB 15.874507860360866
-
-    top 3 best approximations to 15.874507860360866
-     approximation             error                value          
-     6 / 1  * sqrt(7)          0.000000006026678    15.874507866387544
-     999 / 109  * sqrt(3)     -0.000023853376387    15.874484006984479
-     556 / 67  * cbrt(7)      -0.000034164518356    15.874473695842511
-
-    optimal value with SCS 15.874507866355028
-
     top 2 best approximations to 15.874507866355028
      approximation             error                value          
      6 / 1  * sqrt(7)          0.000000000032516    15.874507866387544
      999 / 109  * sqrt(3)     -0.000023859370549    15.874484006984479
-
-    optimal value with OSQP 15.874507866387543
 
     top 2 best approximations to 15.874507866387543
      approximation             error                value          
@@ -92,7 +78,7 @@ into at least some machine-assisted solutions.
 
 ### sanity checker
 
-The value sqrt(7) is arbitrary but serves as a marker.  It is the multiplier 6 in
+The value sqrt(7) shown above is arbitrary but serves as a marker.  It is the multiplier 6 in
 ```
 6 / 1  * sqrt(7)
 ```
