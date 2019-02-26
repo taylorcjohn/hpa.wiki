@@ -14,7 +14,7 @@ hpa was used to recreate the sequence of [fractional representations](https://en
 
 1/1, 3/2, 4/3, 9/7, 13/10, 17/13, 47/36, 64/49, 81/62, 145/111, 226/173, 307/235, 840/643, 1147/878, 3134/2399, 4281/3277, 5428/4155, 6575/5033, 12003/9188, 221482/169539, 233485/178727, 245488/187915, 257491/197103, 269494/206291, 281497/215479, 293500/224667, 305503/233855, 317506/243043, 329509/252231, 341512/261419, 353515/270607, 365518/279795, 377521/288983, 389524/298171, 401527/307359, 413530/316547, 425533/325735, 4692866/3592273...
 
-By suitable choices of threshold (-t 1e-16) and numerator/denominator limit (-n 50000) hpa is able to reproduce this sequence as far as 425533/325735.  Note that the next approximation has numerator (4692866) an order of magnitude higher than 425533:
+By suitable choices of threshold (-t 1e-16) and numerator/denominator limit (-n 50000) *hpa* is able to reproduce this sequence as far as 425533/325735.  Note that the next approximation has numerator (4692866) an order of magnitude higher than 425533:
 ```
 hpa.py -s -v 1.30637788386308069 -2 1 -3 1 -n 500000 -t 1e-16 -x 40
 
@@ -68,7 +68,7 @@ Note that square root and cube roots are suppressed by setting the respective ma
 
 In another Numberphile video on [Transcendental Numbers](https://www.youtube.com/seUU2bZtfgM) presenter
 mathematician Simon Pampena states that Pi can be approximated by the cube root of 31.  This can be
-verified using hpa by suppressing square root matching (-2 1), increasing the cube root limit to 31 (-3 31) and reducing the numerator limit to 1 (-n 1):
+verified using *hpa* by suppressing square root matching (-2 1), increasing the cube root limit to 31 (-3 31) and reducing the numerator limit to 1 (-n 1):
 
 ```
 hpa.py -s -2 1 -3 31 -n 1 -x 1
