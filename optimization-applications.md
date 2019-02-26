@@ -33,7 +33,7 @@ and the calculated optimal value for the solvers
 are also closely related to sqrt(7).  Function *hpa* is able to tease
 out the relationship and identify a factor sqrt(7) from the result.
 
-Note that is only made possible because GP can provide exact or nearly-exact
+Note that this is only made possible because GP can provide exact or nearly-exact
 solutions so that a "signal" can be injected into the problem and retrieved from
 the calculated solution.  Different solvers return slightly different results e.g.
 ```
