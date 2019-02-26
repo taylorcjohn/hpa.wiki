@@ -9,7 +9,7 @@ Note that *hpa* is referenced in these pages as a *function* which is true from 
 
 * Wiki pages
 
-* [[optimization|optimization applications]]
+[[optimization|optimization applications]]
 
-* [[recreational|recreational applications]]
+[[recreational|recreational applications]]
 
