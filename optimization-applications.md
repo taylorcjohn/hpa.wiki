@@ -1,13 +1,19 @@
 # hpa : optimization applications
 
+Note that *hpa* is referenced here as a *function* which is true from a Python perspective, but the code
+actually return not a single value but a sorted list of tuples, each comprising a text representation of the approximation, the error and finally an evaluation of the approximation.  For example:
+```
+(6 / 1)  * sqrt(7)                  0.000000000000002	15.874507866387544
+```
+
 ## Geometric programming
 
-The job project provides a framework for implementing GP problems and automatically submits
+Code in a separate project *jom* provides a framework for implementing GP problems and automatically submits
 the problem to all available solvers *cp.installed_solvers()*
-after which function *hpa()* is applied to the floating point results in an attempt to find close numerical 
+after which function *hpa* is applied to the floating point results in an attempt to find close numerical 
 relations (e.g that the result is very close to a particular fraction or square root of a small integer).
 
-Of course, real-world optimisation problems are unlikely to have such simple results, but hpa()
+Of course, real-world optimisation problems are unlikely to have very simple results, but *hpa*
 can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint influences
 a final solution.
 
@@ -30,7 +36,7 @@ and the calculated optimal value for each of the four solvers
   SCS
   OSQP
 ```
-are also closely related to sqrt(7).  Function hpa() is able to tease
+are also closely related to sqrt(7).  Function *hpa* is able to tease
 out the relationship and identify a factor sqrt(7) from the result.
 
 Note that is only made possible because GP can provide exact or nearly-exact
