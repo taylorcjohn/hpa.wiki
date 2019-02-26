@@ -10,7 +10,7 @@ This investigation was inspired by a Numberphile video presented by mathematicia
 
 and the corresponding Wikipedia article: [Mills' constant](https://en.wikipedia.org/wiki/Mills%27_constant)
 
-hpa was used to recreate the sequence of [fractional representations](https://en.wikipedia.org/wiki/Mills%27_constant#Fractional_representations)
+*hpa* was used to recreate the sequence of [fractional representations](https://en.wikipedia.org/wiki/Mills%27_constant#Fractional_representations)
 ```
  1/1, 3/2, 4/3, 9/7, 13/10, 17/13, 47/36, 64/49, 81/62, 145/111, 226/173,
  307/235, 840/643, 1147/878, 3134/2399, 4281/3277, 5428/4155, 6575/5033,
@@ -132,7 +132,7 @@ For example, dividing 123 by 789 produces 0.155893536121673 but hpa
 shows this to be "approximated" by 41/263 because 123 and 789 share the
 factor 3.
 
-Even harder to discover, hpa can find hidden roots and 'special' numbers like Pi and e as well as reciprocal values (-r).
+Even harder to discover, *hpa* can find hidden roots and 'special' numbers like Pi and e as well as reciprocal values (-r).
 
 For example, 7 / 11 * the cube root of 3 can be "untangled" from the value
 0.917795181104714 which is many orders of magnitude closer to
@@ -171,4 +171,4 @@ top 10 best approximations to 0.9177951
  882 / 961  ratio         -0.000001135379813	0.917793964620187
 ```
 
-Nevertheless, I think it is surprising that hpa() works as well as it does.
+Nevertheless, I think it is surprising that *hpa* works as well as it does.
