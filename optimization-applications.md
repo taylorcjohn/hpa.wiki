@@ -10,7 +10,17 @@ relations (e.g that the result is very close to a particular fraction or square 
 
 Of course, real-world optimisation problems are unlikely to have very simple results, but *hpa*
 can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint influences
-a final solution.
+an eventual solution.
+
+### GP links
+
+* <https://en.wikipedia.org/wiki/Geometric_programming>
+* https://gpkit.readthedocs.io/en/latest/gp101.html
+* http://cvxopt.org
+* https://www.cvxpy.org
+* https://www.cvxpy.org/tutorial/dgp/index.html
+* https://github.com/convexengineering/gpkit
+* <https://stanford.edu/~boyd/papers/pdf/gp_tutorial.pdf>
 
 ### geometric programming operation
 
