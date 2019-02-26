@@ -7,7 +7,7 @@ Note that *hpa* is referenced in these pages as a *function* which is true from 
 (6 / 1)  * sqrt(7)                  0.000000000000002	15.874507866387544
 ```
 
-## Wiki pages
+## applications
 
 [[optimization|optimization applications]]
 
