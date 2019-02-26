@@ -66,7 +66,7 @@ Note that square root and cube roots are suppressed by setting the respective ma
 
 ## Pi is approximately the cube root of 31
 
-In another Numberphile video on [Transcendental Numbers](https://www.youtube.com/seUU2bZtfgM) presenter
+In another Numberphile video on [Transcendental Numbers](https://www.youtube.com/watch?v=seUU2bZtfgM) presenter
 mathematician Simon Pampena states that Pi can be approximated by the cube root of 31.  This can be
 verified using *hpa* by suppressing square root matching (-2 1), increasing the cube root limit to 31 (-3 31) and reducing the numerator limit to 1 (-n 1):
 
