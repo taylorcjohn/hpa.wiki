@@ -66,7 +66,7 @@ derive but when the results are expressed numerically the solutions are less obv
 
 Although *high precision approximation* is a bit clumsy, the intention is to remind users
 that this mechanism requires the floating point input values to generally be expressed with
-high precision i.e. to several decimal places.
+high precision i.e. to many decimal places or significant digits.
 
 It was tempting to contrive the name abbreviation to be *hap* because *hap.py* would be
 rather amusing.  But the name remains *hpa.py* (for now...)
