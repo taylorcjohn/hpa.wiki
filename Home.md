@@ -6,7 +6,7 @@
 -->
 # Welcome to the hpa wiki
 
-If you find *hpa* useful or intriguing please add some more examples.
+If you find *hpa* useful or intriguing please add some more examples to this wiki.
 
 # hpa : high precision approximation
 
