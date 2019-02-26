@@ -29,10 +29,9 @@ sqrt(7):
   constraints = [x >= math.sqrt(7)]
 ```
 
-and the calculated optimal value for each of the four solvers
+and the calculated optimal value for the solvers
 ```
   ECOS
-  ECOS_BB
   SCS
   OSQP
 ```
