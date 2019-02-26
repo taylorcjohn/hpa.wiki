@@ -59,9 +59,7 @@ and *hpa* approximates these:
      999 / 109  * sqrt(3)     -0.000023859403063    15.874484006984479
 ```
 but with sufficient precision to allow the sqrt(7) component to be identified
-with high probability.  See README for project hpa:
-
-<https://github.com/taylorcjohn/hpa/blob/master/README.md>
+with high probability.
 
 ### hpa can provide solution insight
 
