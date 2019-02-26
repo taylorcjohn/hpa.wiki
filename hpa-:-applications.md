@@ -9,5 +9,5 @@ Note that *hpa* is referenced in these pages as a *function* which is true from 
 
 * [[optimization|optimization applications]]
 
-* [[recreational|recreational mathematics]]
+* [[recreational|recreational applications]]
 
