@@ -67,7 +67,7 @@ with high probability.  See README for project hpa:
 
 Many new problem-solving technologies such as neural networks and deep learning provide solutions but
 at the expense of opacity; it is very difficult or impossible to discover how
-solutions have been achieved.  It is hoped that use of hpa() may provide insights
+solutions have been achieved.  It is hoped that use of *hpa* may provide insights
 into at least some machine-assisted solutions.
 
 ### sanity checker
