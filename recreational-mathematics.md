@@ -4,7 +4,7 @@ hpa can be used to discover *hidden* values in high precision floating point val
 
 ## Mills' constant
 
-This investigation was inspired by a Numberphile video presented by mathematician James Grime : [Awesome Prime Number Constant](https://youtu.be/6ltrPVPEwfo) about Mills' constant: 
+This investigation was inspired by a Numberphile video presented by mathematician James Grime: [Awesome Prime Number Constant](https://youtu.be/6ltrPVPEwfo) about the remarkable Mills' constant:
 
 1.3063778838630806904686144926... (sequence A051021 in the OEIS))
 
