@@ -98,9 +98,9 @@ may not realise is equivalent to multiplying the original number by 1001.  The
 subject may also not know that 1001 is 7 x 11 x 13.  By a process of
 disguised division operations the original number can be revealed.
 
-This approximation program (hpa) can be used to uncover hidden numbers
+This approximation program *hpa* can be used to uncover hidden numbers
 in a similar way but without any manipulation or questioning.  For example,
-the ratio 2589 / 7741 can be 'uncovered':
+the ratio 2589 / 7741 can be *uncovered*:
 ```
 python hpa.py -x 2 -n 10000 -v 0.334452913060328
 
