@@ -4,7 +4,9 @@
 2018-02-25 12:00 first version
 
 -->
-# Welcome to the hpa wiki!
+# Welcome to the hpa wiki
+
+If you find *hpa* useful or intriguing please add some more examples.
 
 # hpa : high precision approximation
 
