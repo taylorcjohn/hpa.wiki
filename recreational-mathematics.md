@@ -10,7 +10,7 @@ This investigation was inspired by a Numberphile video presented by mathematicia
 
 and the corresponding Wikipedia article: [Mills' constant](https://en.wikipedia.org/wiki/Mills%27_constant)
 
-hpa was used to recreate the sequence of [fractional approximations](https://en.wikipedia.org/wiki/Mills%27_constant#Fractional_representations)
+hpa was used to recreate the sequence of [fractional representations](https://en.wikipedia.org/wiki/Mills%27_constant#Fractional_representations)
 
 1/1, 3/2, 4/3, 9/7, 13/10, 17/13, 47/36, 64/49, 81/62, 145/111, 226/173, 307/235, 840/643, 1147/878, 3134/2399, 4281/3277, 5428/4155, 6575/5033, 12003/9188, 221482/169539, 233485/178727, 245488/187915, 257491/197103, 269494/206291, 281497/215479, 293500/224667, 305503/233855, 317506/243043, 329509/252231, 341512/261419, 353515/270607, 365518/279795, 377521/288983, 389524/298171, 401527/307359, 413530/316547, 425533/325735, 4692866/3592273...
 
