@@ -88,4 +88,8 @@ which is of interest.  This particular problem may have a simple solution but is
 arithmetic mistake (e.g. miscalculating by a factor 2 or inadvertently inverting the result)
 so use of *hpa* may serve as a sanity checker.
 
+It is suggested that *hpa* could be used routinely, either as a command-line tool or programmatically.
+Matches on particular fractions or with roots, reciprocals, special values etc. may be known or
+expected.  However, if occasional surprises are discovered these may be valuable.
+
 In more complex problems it may be much more difficult to derive such a multiplier.
