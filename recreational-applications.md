@@ -92,7 +92,7 @@ This isn't a very good approximation compared to the fraction 355/113 but it is 
 Note that limiting results to a single approximation (-x 1) isn't a good idea because it prevents
 the possibility of checking the relative error sizes of the *top* result and other approximations.
 
-Showing five results shows that cbrt(31) is substantially better than other cube roots:
+Displaying five results shows that cbrt(31) is substantially better than other cube roots:
 
 ```
 hpa.py -s -2 1 -3 31 -n 1 -x 5
