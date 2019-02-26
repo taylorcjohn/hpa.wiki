@@ -8,6 +8,15 @@
 
 If you find *hpa* useful or intriguing please add some more examples to this wiki.
 
+Of course, I'll be pleased to receive suggestions for alterations to the code or documentation.
+
+Please also let me know if you find errors or have difficulty using *hpa*.
+
+Thanks, 
+
+John Taylor
+
+
 # hpa : high precision approximation
 
 Find rational approximations and other matches to floating point values
