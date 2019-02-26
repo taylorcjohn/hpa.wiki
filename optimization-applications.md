@@ -78,6 +78,6 @@ The value sqrt(7) shown above is arbitrary but serves as a marker.  It is the mu
 ```
 which is of interest.  This particular problem may have a simple solution but is easy to make an
 arithmetic mistake (e.g. miscalculating by a factor 2 or inadvertently inverting the result)
-so use of hpa may serve as a sanity checker.
+so use of *hpa* may serve as a sanity checker.
 
 In more complex problems it may be much more difficult to derive such a multiplier.
