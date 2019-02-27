@@ -87,7 +87,7 @@ Now, can you discover the numerator and divisor you used from this value or a ne
 
 If you remove the last two digits to obtain the slightly less precise 0.3344529130603 and use *hpa* you can
 still discover 2589 and 7741:
-
+```
 top 3 best approximations to 0.3344529130603
 
  approximation                       error              value          
@@ -95,11 +95,11 @@ top 3 best approximations to 0.3344529130603
  (2589 / 7741)  ratio                0.000000000000028	0.334452913060328
  (857 / 8103)  * sqrt(10)            0.000000000029210	0.334452913089510
  (1667 / 9057)  * cbrt(6)           -0.000000000589153	0.334452912471147
-
+```
 The second-best estimate is correct to ten decimal places which is extremely close.  But the best estimate is more than a thousand time better still.
 
 Repeating the operation with the second value, also slightly truncated to 0.3344529130895:
-
+```
  top 3 best approximations to 0.3344529130895
 
  approximation                       error              value          
@@ -107,9 +107,8 @@ Repeating the operation with the second value, also slightly truncated to 0.3344
  (857 / 8103)  * sqrt(10)            0.000000000000010	0.334452913089510
  (2589 / 7741)  ratio               -0.000000000029172	0.334452913060328
  (1667 / 9057)  * cbrt(6)           -0.000000000618353	0.334452912471147
-
+```
 shows that this time the ‘approximation’ (857 / 8103)  * sqrt(10) is found.
-
 
 
 
