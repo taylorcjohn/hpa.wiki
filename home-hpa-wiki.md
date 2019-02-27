@@ -145,7 +145,7 @@ hpa.py -s -v 0.3344529130603 -n 10000 -3 1 -2 1
  (97 / 290)  ratio                   0.000029845560390	0.334482758620690
  (96 / 287)  ratio                   0.000041860458864	0.334494773519164
 ```
-Of all ratios tested where neither numerator or divisor exceeds 10000 the ratio:
+Of all fractions tested where neither numerator or divisor exceeds 10000 the ratio:
 ```
 (2589 / 7741)  ratio
 ```
