@@ -70,15 +70,6 @@ which can be better interpreted using hpa()
 These problems may have analytic solutions which are relatively easy to
 derive but when the results are expressed numerically the solutions are less obvious.
 
-### Project name
-
-Although *high precision approximation* is a bit clumsy, the intention is to remind users
-that this mechanism requires the floating point input values to generally be expressed with
-high precision i.e. to many decimal places or significant digits.
-
-It was tempting to contrive the name abbreviation to be *hap* because *hap.py* would be
-rather amusing.  But the name remains *hpa.py* (for now...)
-
 ## extreme approximation
 
 Suppose you divide 2589 by 7741 to obtain 0.334452913060328
@@ -151,3 +142,11 @@ Of all fractions tested where neither numerator or denominator exceeds 10000 the
 ```
 is overwhelmingly closer to approximating 0.3344529130603 than any other fraction.
 
+### Project name
+
+Although *high precision approximation* is a bit clumsy, the intention is to remind users
+that this mechanism requires the floating point input values to generally be expressed with
+high precision i.e. to many decimal places or significant digits.
+
+It was tempting to contrive the name abbreviation to be *hap* because *hap.py* would be
+rather amusing.  But the name remains *hpa.py* (for now...)
