@@ -123,4 +123,31 @@ is found.
 
 Notice that the third-best estimate is the same in each case.
 
+Using the same numerator/divisor limit as in these examples (10000) but turning off square root
+and cube root matching shows only ration matches:
+```
+hpa.py -s -v 0.3344529130603 -n 10000 -3 1 -2 1
+
+ settings: nd 10000 sm 1 cm 1 thr 1e-09
+
+ top 10 best approximations to 0.3344529130603
+
+ approximation                       error              value          
+
+ (2589 / 7741)  ratio                0.000000000000028	0.334452913060328
+ (1892 / 5657)  ratio               -0.000000022835799	0.334452890224501
+ (697 / 2084)  ratio                 0.000000061987685	0.334452975047985
+ (498 / 1489)  ratio                -0.000000260273195	0.334452652787105
+ (199 / 595)  ratio                  0.000000868452305	0.334453781512605
+ (100 / 299)  ratio                 -0.000004752525183	0.334448160535117
+ (99 / 296)  ratio                   0.000006546399159	0.334459459459459
+ (98 / 293)  ratio                   0.000018076700792	0.334470989761092
+ (97 / 290)  ratio                   0.000029845560390	0.334482758620690
+ (96 / 287)  ratio                   0.000041860458864	0.334494773519164
+```
+Of all ratios tested where neither numerator or divisor exceeds 10000 the ratio:
+```
+(2589 / 7741)  ratio
+```
+is overwhelmingly closer to the approximating 0.3344529130603 than any other fraction
 
