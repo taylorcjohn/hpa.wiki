@@ -121,6 +121,6 @@ shows that this time the ‘approximation’
 ```
 is found.
 
-
+Notice that the third-best estimate is the same in each case.
 
 
