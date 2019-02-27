@@ -83,7 +83,7 @@ rather amusing.  But the name remains *hpa.py* (for now...)
 
 Suppose you divide 2589 by 7741 to obtain 0.334452913060328
 
-Now, can you discover the numerator and divisor you used from this value or a nearly similar value?
+Now, can you discover the numerator and denominator you used from this value or a nearly similar value?
 
 If you remove the last two digits to obtain the slightly less precise 0.3344529130603 and use *hpa* you can
 still discover 2589 and 7741:
@@ -123,7 +123,7 @@ is found.
 
 Notice that the third-best estimate is the same in each case.
 
-Using the same numerator/divisor limit as in these examples (10000) but turning off square root
+Using the same numerator/denominator or limit as in these examples (10000) but turning off square root
 and cube root matching shows only rational matches:
 ```
 hpa.py -s -v 0.3344529130603 -n 10000 -3 1 -2 1
@@ -145,7 +145,7 @@ hpa.py -s -v 0.3344529130603 -n 10000 -3 1 -2 1
  (97 / 290)  ratio                   0.000029845560390	0.334482758620690
  (96 / 287)  ratio                   0.000041860458864	0.334494773519164
 ```
-Of all fractions tested where neither numerator or divisor exceeds 10000 the ratio:
+Of all fractions tested where neither numerator or denominator exceeds 10000 the ratio:
 ```
 (2589 / 7741)  ratio
 ```
