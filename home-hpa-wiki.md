@@ -123,7 +123,7 @@ is found.
 
 Notice that the third-best estimate is the same in each case.
 
-Using the same numerator/denominator or limit as in these examples (10000) but turning off square root
+Using the same numerator/denominator limit as in these examples (10000) but turning off square root
 and cube root matching shows only rational matches:
 ```
 hpa.py -s -v 0.3344529130603 -n 10000 -3 1 -2 1
