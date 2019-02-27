@@ -149,5 +149,5 @@ Of all ratios tested where neither numerator or divisor exceeds 10000 the ratio:
 ```
 (2589 / 7741)  ratio
 ```
-is overwhelmingly closer to the approximating 0.3344529130603 than any other fraction
+is overwhelmingly closer to approximating 0.3344529130603 than any other fraction.
 
