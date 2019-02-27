@@ -102,7 +102,7 @@ The original two integers are given in the ‘approximation’
 (2589 / 7741)  ratio
 ```
 
-The second-best estimate is correct to ten decimal places which is extremely close.  But the best estimate is more than a thousand time better still.  It seems reasonable to guess that the source of the original value was
+The second-best estimate is correct to ten decimal places which is extremely close.  But the best estimate is more than a thousand times better still.  It seems reasonable to guess that the source of the original value was
 the division of 2589 by 7741.
 
 Repeating the operation with the second value, also slightly truncated to 0.3344529130895:
