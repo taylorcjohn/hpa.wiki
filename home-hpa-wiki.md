@@ -3,7 +3,7 @@
 
 2018-02-25 12:00 first version
 -->
-# Welcome to the hpa wiki
+# welcome to the hpa wiki
 
 If you find *hpa* useful or intriguing please add some more examples to this wiki.
 
@@ -142,7 +142,7 @@ Of all fractions tested where neither numerator or denominator exceeds 10000 the
 ```
 is overwhelmingly closer to approximating 0.3344529130603 than any other fraction.
 
-### Project name
+### project name
 
 Although *high precision approximation* is a bit clumsy, the intention is to remind users
 that this mechanism requires the floating point input values to generally be expressed with
