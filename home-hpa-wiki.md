@@ -2,7 +2,6 @@
 2018-02-25 12:00
 
 2018-02-25 12:00 first version
-
 -->
 # Welcome to the hpa wiki
 
@@ -15,6 +14,15 @@ Please also let me know if you find errors or have difficulty using *hpa*.
 Thanks, 
 
 John Taylor
+
+# reasons for high precision
+
+Ordinarily it makes sense to limit precision to realistically low numbers of significant digits.  To quote a dimension to unmeasurable accuracy or to convert estimated finger-in-the-air budgets from one currency to another using a six-digit conversion rate is usually absurd.  Journalists are often guilty of these numerical excesses but so too are some scientists.
+
+However, there can be good reasons for retaining many digits because there may be important details lurking in precise calculation and it may be possible to discover surprising traces of previous operations.
+
+This project provides a mechanism for discovering accurate rational approximations and also permits discovery of
+a variety of mathematical combinations with small integer roots, common numbers such as Pi, e, Phi and reciprocal relations.
 
 
 # hpa : high precision approximation
