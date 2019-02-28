@@ -23,7 +23,7 @@ This project provides a mechanism for discovering accurate rational approximatio
 a variety of mathematical combinations with small integer roots, common numbers such as Pi, e, Phi and reciprocal relations.
 
 
-# hpa : high precision approximation
+## hpa : high precision approximation
 
 Find rational approximations and other matches to floating point values
 
@@ -31,14 +31,14 @@ The name "high precision approximation" is a deliberate apparent
 oxymoron - it only works well with high internal precision
 even though the intention is approximation...
 
-### Rationale
+## rationale
 
 To obtain insight into numerical solutions and hints to underlying symmetry
 
 This function attempts to find close approximations using simple
 fractions or measures using common roots such as sqrt(2)
 
-### Summary
+## summary
 
 A long time ago I wrote a simple program to find close rational
 approximations to numbers and to show how closely the fractions
@@ -140,7 +140,7 @@ Of all fractions tested where both numerator and denominator are less than 10000
 ```
 is overwhelmingly closer to approximating 0.3344529130603 than any other fraction.
 
-### project name
+## project name
 
 Although *high precision approximation* is a bit clumsy, the intention is to remind users
 that this mechanism requires the floating point input values to generally be expressed with
