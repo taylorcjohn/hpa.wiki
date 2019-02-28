@@ -40,7 +40,7 @@ fractions or measures using common roots such as sqrt(2)
 
 ## summary
 
-A long time ago I wrote a simple program to find close rational
+A long time ago I wrote a simple program (in C) to find close rational
 approximations to numbers and to show how closely the fractions
 approximate the values in question.  For example to find successively
 better approximations to Pi : 3/1... 22/7, 179/57... 355/113 etc.
