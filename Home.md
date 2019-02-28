@@ -143,7 +143,7 @@ is overwhelmingly closer to approximating 0.3344529130603 than any other fractio
 ## project name
 
 Although *high precision approximation* is a bit clumsy, the intention is to remind users
-that this mechanism requires the floating point input values to generally be expressed with
+that this mechanism generally requires the floating point input values to be expressed with
 high precision i.e. to many decimal places or significant digits.
 
 It was tempting to contrive the name abbreviation to be *hap* because *hap.py* would be
