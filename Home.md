@@ -56,7 +56,7 @@ For example, if a value is shown to be 7.853981633974 the function can
 discover that it is actually extremely close to 5/2 * Pi which may be
 useful to help understand the problem.
 
-Optimisation methods often give exact solutions to optimisation
+Optimisation methods often give exact or nearly-exact solutions to optimisation
 problems but these may be disguised rational answers such as 3/7 or
 sqrt(2)/2
 
