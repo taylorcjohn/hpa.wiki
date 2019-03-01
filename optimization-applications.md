@@ -84,7 +84,7 @@ The value sqrt(7) shown above is arbitrary but serves as a marker.  It is the mu
 ```
 6 / 1  * sqrt(7)
 ```
-which is of interest.  This particular problem may have a simple solution but is easy to make an
+which is of interest.  This particular problem may have a simple solution but it is easy to make an
 arithmetic mistake (e.g. miscalculating by a factor 2 or inadvertently inverting the result)
 so use of *hpa* may serve as a sanity checker.
 
