@@ -27,6 +27,8 @@ an eventual solution.
 In this simple example the constraints are expressed using the square root function
 sqrt(7):
 ```
+  import cvxpy as cp
+...
   x = cp.Variable(5)
 
   obj = cp.Minimize(x[0] + cp.norm(x, 1))
