@@ -9,8 +9,8 @@ after which function *hpa* is applied to the floating point results in an attemp
 relations (e.g that the result is very close to a particular fraction or square root of a small integer).
 
 Of course, real-world optimisation problems are unlikely to have very simple results, but *hpa*
-can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint influences
-an eventual solution.
+can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint contributes 
+to the solution.
 
 ### GP links
 
