@@ -9,8 +9,10 @@ but for convenience the first line of hpy.py is
 #!/usr/bin/env python
 ```
 If the the file has execute (e.g. 755) permissions it can executed without specifying the interpreter (python)
-or via a copy or symbolic link with a different name if hpa.py is just too many characters to type (it's too many for me...)
-
+or via a copy or symbolic link with a different name.  An alias could allow extra command line arguments to be added automatically; for example, adding the -s (settings) argument:
+```
+alias hp='python ~/Documents/GitHub/hpa/hpa/hpa.py -s'
+```
 #### python hpa.py
 
 Note that no numerator/denominator values greater than 1000 are
