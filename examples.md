@@ -1,4 +1,4 @@
-### hpa examples
+This shows a few command line examples
 
 #### python hpa.py
 
