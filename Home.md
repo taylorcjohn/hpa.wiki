@@ -1,5 +1,5 @@
 <!--
-2018-02-28 10:00
+2020-04-26 13:00
 -->
 # welcome to the hpa wiki
 
@@ -16,6 +16,8 @@ John Taylor
 # reasons for high precision
 
 Ordinarily it makes sense to limit precision to realistically low numbers of significant digits.  To quote a dimension to unmeasurable accuracy or to convert estimated finger-in-the-air amounts from one currency to another using a six-digit conversion rate is usually absurd.  Newspapers are often guilty of these numerical excesses.
+
+See also https://xkcd.com/2295/
 
 However, there can be good reasons for retaining many digits because there may be important details lurking in precise calculation and it may be possible to discover surprising traces of previous operations.
 
