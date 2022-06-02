@@ -9,14 +9,26 @@ after which function *hpa* is applied to the floating point results in an attemp
 relations (e.g that the result is very close to a particular fraction or square root of a small integer).
 
 Of course, real-world optimisation problems are unlikely to have very simple results, but *hpa*
-can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint influences
-a final solution.
+can be used to help discover relationships in elementary test problems.  It could be useful to solve an optimisation problem in stages constraint-by-constraint, learning the ways in which each constraint contributes 
+to the solution.
+
+### GP links
+
+* <https://en.wikipedia.org/wiki/Geometric_programming>
+* https://gpkit.readthedocs.io/en/latest/gp101.html
+* http://cvxopt.org
+* https://www.cvxpy.org
+* https://www.cvxpy.org/tutorial/dgp/index.html
+* https://github.com/convexengineering/gpkit
+* <https://stanford.edu/~boyd/papers/pdf/gp_tutorial.pdf>
 
 ### geometric programming operation
 
 In this simple example the constraints are expressed using the square root function
 sqrt(7):
 ```
+  import cvxpy as cp
+...
   x = cp.Variable(5)
 
   obj = cp.Minimize(x[0] + cp.norm(x, 1))
@@ -74,8 +86,10 @@ The value sqrt(7) shown above is arbitrary but serves as a marker.  It is the mu
 ```
 6 / 1  * sqrt(7)
 ```
-which is of interest.  This particular problem may have a simple solution but is easy to make an
+which is of interest.  This particular problem may have a simple solution but it is easy to make an
 arithmetic mistake (e.g. miscalculating by a factor 2 or inadvertently inverting the result)
 so use of *hpa* may serve as a sanity checker.
 
-In more complex problems it may be much more difficult to derive such a multiplier.
+It is suggested that *hpa* could be used routinely, either as a command-line tool or programmatically.
+Matches on particular fractions or with roots, reciprocals, special values etc. may be known or
+expected.  However, if occasional surprises are discovered these may be valuable.
