@@ -245,7 +245,7 @@ settings: nd 1000 sm 10 cm 10 thr 1e-09 pi2
  (178 / 207)  * cbrt(7)              0.000001926067161	1.644935992915388
 ```
 
-#### hp -P -r 0.607927101854
+#### python hpa.py -P -r 0.607927101854
 
 Reciprocal of Pi squared
 
